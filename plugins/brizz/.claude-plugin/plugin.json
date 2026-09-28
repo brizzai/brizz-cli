@@ -11,6 +11,7 @@
   "homepage": "https://github.com/brizzai/brizz-cli",
   "repository": "https://github.com/brizzai/brizz-cli",
   "license": "MIT",
+  "privacyPolicyUrl": "https://www.brizz.ai/privacy",
   "keywords": [
     "brizz",
     "analytics",
