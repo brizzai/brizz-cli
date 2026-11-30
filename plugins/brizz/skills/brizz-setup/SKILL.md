@@ -95,4 +95,5 @@ covers getting spans flowing in the first place.
 
 - Data exists, user wants to know what's wrong → **brizz-investigate** skill (investigation workflow, flags, exit codes)
 - No data yet, or a service looks sparse → **brizz-instrument** skill
+- User wants agents to ticket, fix or verify issues on their own → **brizz-issue-pipeline** skill
 - Deeper questions once connected → the MCP server ships its own runbooks; list them with `brizz_list_skills`

@@ -46,13 +46,14 @@ Installing the plugin also registers the hosted **Brizz MCP server**
 (`https://platform.brizz.dev/mcp`), so Claude Code can query sessions, issues, and metrics
 without the CLI. Authorize it from `/mcp` on first use.
 
-It ships three skills:
+It ships four skills:
 
 | Skill | For |
 |---|---|
 | `brizz-setup` | Install the CLI, authenticate, set tenant/app scope, verify the connection |
 | `brizz-instrument` | Add the Brizz SDK to an app, or fix one that sends nothing |
 | `brizz-investigate` | Investigate sessions, issues, and evidence with `brizz` |
+| `brizz-issue-pipeline` | Design an agent loop that tickets, fixes and verifies Brizz issues, and write each agent's prompt |
 
 ## Reporting issues
 
