@@ -4,6 +4,13 @@ All notable changes to the Brizz CLI are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.5] — 2026-12-10
+
+- **`brizz api` calls any Brizz API route directly.** Read routes run straight away; anything that changes data asks for confirmation first.
+- `issues list --status` and `issues browse --status` accept `saved`, the new "save for later" status.
+- `brizz auth login` says why a sign-in was refused — for example, when it was finished in a different browser from the one that started it.
+- Dependency updates.
+
 ## [0.3.4] — 2026-09-22
 
 - **`brizz` now identifies itself to the Brizz API** as `brizz-cli/0.3.4`, and appends the AI agent it is running inside when there is one — `brizz-cli/0.3.4 (claude-code)`.
