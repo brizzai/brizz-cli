@@ -4,6 +4,10 @@ All notable changes to the Brizz CLI are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.3.6] — 2026-12-29
+
+- **`brizz auth login` now keeps you signed in for 30 days**, not 12 hours.
+
 ## [0.3.5] — 2026-12-10
 
 - **`brizz api` calls any Brizz API route directly.** Read routes run straight away; anything that changes data asks for confirmation first.
